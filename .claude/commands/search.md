@@ -29,7 +29,13 @@
 
 ### 2. 検索実行
 
-展開キーワードのそれぞれで curl を使って検索する。
+まず `$REDMINE_URL` の実際の値を取得する。
+
+```bash
+echo "$REDMINE_URL"
+```
+
+次に、展開キーワードのそれぞれで curl を使って検索する。
 
 ```bash
 curl -s \
@@ -57,7 +63,7 @@ curl -s \
 - 検索条件サマリー（対象プロジェクト・展開キーワード一覧）
 - 件数サマリー（例：「8件見つかりました」）
 - テーブル形式で `スコア` / `#id` / `title` / `type` を一覧表示
-  - `#id` は `[#<id>]($REDMINE_URL/issues/<id>)` 形式のMarkdownリンクにする（例: `[#42](https://redmine-personal.g2staging.farend.ne.jp/issues/42)`）
+  - `#id` は手順2で取得した `$REDMINE_URL` の実際の値を使って `[#<id>](<実際のURL>/issues/<id>)` 形式のMarkdownリンクにする（例: `[#42](https://your-redmine.example.com/issues/42)`）
 - 該当なしの場合は「該当するチケットが見つかりませんでした」と表示
 
 ## ルール

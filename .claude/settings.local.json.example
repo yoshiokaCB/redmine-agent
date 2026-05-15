@@ -1,0 +1,9 @@
+{
+  "env": {
+    "REDMINE_URL": "https://your_domain",
+    "REDMINE_API_KEY": "your_api_key_here",
+    "REDMINE_DEFAULT_PROJECT": "default_project_name",
+    "SLACK_USER_TOKEN": "xoxp-your_user_token_here",
+    "SLACK_USER_ID": "U0123456789"
+  }
+}

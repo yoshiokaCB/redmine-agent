@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "defaultMode": "bypassPermissions",
+    "allow": [
+      "Bash(*)"
+    ],
+    "deny": [
+    //   "Bash(rm *)",
+    //   "Bash(rmdir *)",
+    //   "Bash(unlink *)",
+    //   "Bash(shred *)",
+    //   "Bash(dd *)",
+    //   "Bash(truncate *)",
+    //   "Bash(sudo rm *)"
+    ]
+  }
+}
